@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrup. Картинки</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <nav class="navbar md:navbar-expand bg-1" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Главная</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">Меню</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="forma.html">Войти в аккаунт</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="card.html">Карточки</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="images.html">Картинки</a>
+                        </li>
+
+                    </ul>
+                    <form class="hstack gap-2" role="search">
+                        <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn-solid btn-icon theme-secondary" type="submit">
+                            <svg class="bi" width="16" height="16">
+                                <use href="#search" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Картинки</h2>
+
+        <div id="carouselExample" class="carousel carousel-overlay">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://repository-images.githubusercontent.com/177928754/e265fc00-7a69-11e9-8130-e5aa22288ba7"
+                        class="d-block w-100" alt="рис1">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://i.pinimg.com/originals/dc/63/82/dc6382810ddd5a2f9fa12c07dcdff9a8.png"
+                        class="d-block w-100" alt="рис2">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://i.pinimg.com/originals/01/45/2f/01452ff8c01984e53e02ef877afd6917.png?nii=t"
+                        class="d-block w-100" alt="рис3">
+                </div>
+            </div>
+
+            <div class="carousel-overlay-controls">
+                <div class="btn-group">
+                    <button class="btn-icon btn-subtle theme-inverse" type="button" data-bs-target="#carouselExample"
+                        data-bs-slide="prev" aria-label="Previous">
+                        <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    </button>
+                    <button class="btn-icon btn-subtle theme-inverse" type="button" data-bs-target="#carouselExample"
+                        data-bs-slide="next" aria-label="Next">
+                        <span class="carousel-icon-next" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-center mb-4">Из истории</h2>
+        <p class="font-body">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eveniet rem temporibus aut
+            provident corporis quidem repellat placeat possimus nostrum. Non veritatis excepturi dicta quae modi dolorum
+            laborum! Earum, minima quos.
+            Ut sunt nemo atque magnam non voluptatem consectetur rem neque eum earum, eaque necessitatibus possimus
+            quae, eius exercitationem ad vel enim aliquid quasi? Dolorum quae facere deserunt repellat numquam culpa.
+            Non harum voluptas, tenetur, fugiat hic eveniet voluptate quod sit eum debitis eligendi esse illo nemo, eius
+            perspiciatis tempora. Laudantium dolor minima culpa officiis facilis ea eveniet deserunt suscipit dolore!
+        </p>
+
+    </div>
+
+    <!-- Подключаем только один JS-файл от Bootstrap 6 -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+        crossorigin="anonymous"></script>
+</body>
+
+
+
+</html>
